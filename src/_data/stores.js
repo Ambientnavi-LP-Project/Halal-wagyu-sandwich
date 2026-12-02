@@ -89,7 +89,7 @@ module.exports = {
       // ===== 銀座限定: 追加メニュー(extra_menu)。この店舗だけに表示される =====
       extra_menu: [
         {
-          img: "/assets/ginza/kobe-beef-burger.jpg",
+          img: "https://burger.halal-food-wagyu.com/assets/burger2.jpg",
           name: "Kobe Beef Burger",
           desc: "Triple-stacked Kobe Beef patties · Melted cheddar · Fresh tomato & lettuce · Branded brioche bun"
         },
@@ -104,7 +104,7 @@ module.exports = {
         label: "GINZA EXCLUSIVE",
         logo: "/assets/ginza/kobe-beef-logo.png",
         images: [
-          "/assets/ginza/concept-burger.jpg",
+          "https://burger.halal-food-wagyu.com/assets/burger.jpg",
           "/assets/ginza/concept-steak.jpg"
         ],
         heading: "Now Serving<br/>Kobe Beef",
